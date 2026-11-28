@@ -1,0 +1,855 @@
+{
+  "app_title": "식권×N",
+  "updated_at": "2026-11-28T10:01:00+09:00",
+  "total_count": 32,
+  "restaurants": [
+    {
+      "id": "rest_01",
+      "sikdae_name": "고고짬뽕(대전)",
+      "naver_name": "고고짬뽕",
+      "category": "중식",
+      "distance_m": 620,
+      "match_status": "MATCHED",
+      "naver_place_id": "11670684",
+      "naver_url": "https://map.naver.com/p/search/%EA%B3%A0%EA%B3%A0%EC%A7%AC%EB%BD%95/place/11670684?c=14.56,0,0,0,dh&placePath=%2Fhome%3Fbk_query%3D%EA%B3%A0%EA%B3%A0%EC%A7%AC%EB%BD%95%26entry%3Dpll%26from%3Dmap%26fromPanelNum%3D2%26timestamp%3D202611271904%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B3%A0%EA%B3%A0%EC%A7%AC%EB%BD%95",
+      "menus": [
+        {
+          "name": "고고짬뽕",
+          "rep": true
+        },
+        {
+          "name": "샐러드탕수육",
+          "rep": true
+        },
+        {
+          "name": "고고짜장",
+          "rep": false
+        },
+        {
+          "name": "황금짜장밥",
+          "rep": false
+        },
+        {
+          "name": "고추짜장",
+          "rep": false
+        },
+        {
+          "name": "고추짜장밥",
+          "rep": false
+        },
+        {
+          "name": "고고짬뽕밥",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_02",
+      "sikdae_name": "국수나무 대전전민점",
+      "naver_name": "국수나무 대전전민점",
+      "category": "분식/면",
+      "distance_m": 580,
+      "match_status": "MATCHED",
+      "naver_place_id": "2075126956",
+      "naver_url": "https://map.naver.com/p/entry/place/2075126956?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271904%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "생면국수",
+          "rep": true
+        },
+        {
+          "name": "왕돈까스",
+          "rep": true
+        },
+        {
+          "name": "알밥정식",
+          "rep": false
+        },
+        {
+          "name": "국치세트(국수+치즈돈까스)",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_03",
+      "sikdae_name": "국영수떡볶이",
+      "naver_name": "국영수떡볶이",
+      "category": "분식/면",
+      "distance_m": 610,
+      "match_status": "MATCHED",
+      "naver_place_id": "1424468554",
+      "naver_url": "https://map.naver.com/p/entry/place/1424468554?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271906%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "국영수 떡볶이",
+          "rep": true
+        },
+        {
+          "name": "모듬튀김",
+          "rep": true
+        },
+        {
+          "name": "찰순대",
+          "rep": false
+        },
+        {
+          "name": "참치마요컵밥",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_04",
+      "sikdae_name": "등촌샤브칼국수(문지점)",
+      "naver_name": "등촌샤브칼국수",
+      "category": "한식",
+      "distance_m": 320,
+      "match_status": "MATCHED",
+      "naver_place_id": "1878081711",
+      "naver_url": "https://map.naver.com/p/entry/place/1878081711?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271906%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "버섯매운탕칼국수(1인)",
+          "rep": true
+        },
+        {
+          "name": "소고기샤브(추가)",
+          "rep": true
+        },
+        {
+          "name": "들깨칼국수",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_05",
+      "sikdae_name": "롯데리아 대전전민",
+      "naver_name": "롯데리아 대전전민점",
+      "category": "패스트푸드",
+      "distance_m": 650,
+      "match_status": "MATCHED",
+      "naver_place_id": "1898272218",
+      "naver_url": "https://map.naver.com/p/entry/place/1898272218?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271907%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "리아 불고기 세트",
+          "rep": true
+        },
+        {
+          "name": "새우버거 세트",
+          "rep": true
+        },
+        {
+          "name": "한우불고기 세트",
+          "rep": false
+        },
+        {
+          "name": "핫크리스피치킨버거 세트",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_06",
+      "sikdae_name": "맘스터치 전민점",
+      "naver_name": "맘스터치 대전전민점",
+      "category": "패스트푸드",
+      "distance_m": 670,
+      "match_status": "MATCHED",
+      "naver_place_id": "1683483105",
+      "naver_url": "https://map.naver.com/p/entry/place/1683483105?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271908%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "싸이버거 세트",
+          "rep": true
+        },
+        {
+          "name": "화이트갈릭버거 세트",
+          "rep": true
+        },
+        {
+          "name": "인크레더블버거 세트",
+          "rep": false
+        },
+        {
+          "name": "딥치즈버거 세트",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_07",
+      "sikdae_name": "문지로 쭈꾸미",
+      "naver_name": "문지로쭈꾸미",
+      "category": "한식",
+      "distance_m": 280,
+      "match_status": "MATCHED",
+      "naver_place_id": "1320584580",
+      "naver_url": "https://map.naver.com/p/entry/place/1320584580?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271909%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "쭈꾸미볶음 정식(점심특선)",
+          "rep": true
+        },
+        {
+          "name": "직화쭈꾸미 덮밥",
+          "rep": true
+        },
+        {
+          "name": "왕새우튀김",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_08",
+      "sikdae_name": "반타이소이54",
+      "naver_name": "반타이소이54",
+      "category": "아시안",
+      "distance_m": 490,
+      "match_status": "MATCHED",
+      "naver_place_id": "2092632170",
+      "naver_url": "https://map.naver.com/p/entry/place/2092632170?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271909%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "소고기 쌀국수",
+          "rep": true
+        },
+        {
+          "name": "팟타이",
+          "rep": true
+        },
+        {
+          "name": "카오팟(태국식 볶음밥)",
+          "rep": false
+        },
+        {
+          "name": "똠얌꿍 쌀국수",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_09",
+      "sikdae_name": "본도시락 대전문지점",
+      "naver_name": "본도시락 대전문지점",
+      "category": "도시락/한식",
+      "distance_m": 250,
+      "match_status": "MATCHED",
+      "naver_place_id": "1446526703",
+      "naver_url": "https://map.naver.com/p/search/%EB%B3%B8%EB%8F%84%EC%8B%9C%EB%9D%BD%20%EB%8C%80%EC%A0%84%EB%AC%B8%EC%A7%80%EC%A0%90/place/1446526703?c=14.56,0,0,0,dh&placePath=%2Fhome%3Fentry%3Dbmp%26from%3Dmap%26fromPanelNum%3D2%26timestamp%3D202611271910%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%B3%B8%EB%8F%84%EC%8B%9C%EB%9D%BD%20%EB%8C%80%EC%A0%84%EB%AC%B8%EC%A7%80%EC%A0%90",
+      "menus": [
+        {
+          "name": "바싹불고기 오징어 한상",
+          "rep": true
+        },
+        {
+          "name": "제육쌈밥 도시락",
+          "rep": true
+        },
+        {
+          "name": "광양식바싹불고기 반상",
+          "rep": false
+        },
+        {
+          "name": "매콤낙지볶음 반상",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_10",
+      "sikdae_name": "봉시보쌈",
+      "naver_name": "봉시보쌈",
+      "category": "한식",
+      "distance_m": 540,
+      "match_status": "MATCHED",
+      "naver_place_id": "1141249276",
+      "naver_url": "https://map.naver.com/p/entry/place/1141249276?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271911%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "보쌈정식(점심특선)",
+          "rep": true
+        },
+        {
+          "name": "쟁반국수",
+          "rep": false
+        },
+        {
+          "name": "봉시보쌈(소)",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_11",
+      "sikdae_name": "스시안",
+      "naver_name": "스시안",
+      "category": "일식",
+      "distance_m": 600,
+      "match_status": "MATCHED",
+      "naver_place_id": "1873487216",
+      "naver_url": "https://map.naver.com/p/entry/place/1873487216?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271911%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "점심특선 초밥(10p+우동)",
+          "rep": true
+        },
+        {
+          "name": "모듬초밥(12p)",
+          "rep": true
+        },
+        {
+          "name": "연어초밥(10p)",
+          "rep": false
+        },
+        {
+          "name": "회덮밥",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_12",
+      "sikdae_name": "시화",
+      "naver_name": "시화",
+      "category": "한식/주점",
+      "distance_m": 510,
+      "match_status": "MATCHED",
+      "naver_place_id": "2061895507",
+      "naver_url": "https://map.naver.com/p/entry/place/2061895507?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271911%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "오늘의 점심특선",
+          "rep": true
+        },
+        {
+          "name": "제육덮밥",
+          "rep": true
+        },
+        {
+          "name": "김치찌개",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_13",
+      "sikdae_name": "신동양대반점",
+      "naver_name": "신동양대반점",
+      "category": "중식",
+      "distance_m": 690,
+      "match_status": "MATCHED",
+      "naver_place_id": "12077842",
+      "naver_url": "https://map.naver.com/p/entry/place/12077842?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271912%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "짜장면",
+          "rep": true
+        },
+        {
+          "name": "삼선짬뽕",
+          "rep": true
+        },
+        {
+          "name": "간짜장",
+          "rep": false
+        },
+        {
+          "name": "잡채밥",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_14",
+      "sikdae_name": "써브웨이(대전전민점)",
+      "naver_name": "써브웨이 대전전민점",
+      "category": "패스트푸드",
+      "distance_m": 640,
+      "match_status": "MATCHED",
+      "naver_place_id": "369889293",
+      "naver_url": "https://map.naver.com/p/entry/place/369889293?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271912%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "이탈리안 비엠티 (15cm)",
+          "rep": true
+        },
+        {
+          "name": "에그마요 (15cm)",
+          "rep": true
+        },
+        {
+          "name": "로스트치킨 (15cm)",
+          "rep": false
+        },
+        {
+          "name": "스테이크&치즈 (15cm)",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_15",
+      "sikdae_name": "아피야(AFIYA)",
+      "naver_name": "아피야",
+      "category": "카페/브런치",
+      "distance_m": 460,
+      "match_status": "MATCHED",
+      "naver_place_id": "38523184",
+      "naver_url": "https://map.naver.com/p/entry/place/38523184?lng=127.3521181&lat=36.3604825&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611280953%26locale%3Dko%26svcName%3Dmap_pcv5&entry=plt&searchType=place&c=15.00,0,0,0,dh",
+      "menus": [
+        {
+          "name": "아메리카노",
+          "rep": true
+        },
+        {
+          "name": "브런치 플레이트",
+          "rep": true
+        },
+        {
+          "name": "클럽 샌드위치",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_16",
+      "sikdae_name": "알리바바 트레져",
+      "naver_name": "알리바바 트레져",
+      "category": "카페/디저트",
+      "distance_m": 420,
+      "match_status": "MATCHED",
+      "naver_place_id": "1648387603",
+      "naver_url": "https://map.naver.com/p/entry/place/1648387603?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271913%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "아메리카노",
+          "rep": true
+        },
+        {
+          "name": "시그니처 라떼",
+          "rep": true
+        },
+        {
+          "name": "크로플",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_17",
+      "sikdae_name": "엉클부대찌개 문지동점",
+      "naver_name": "엉클부대찌개 문지동점",
+      "category": "한식",
+      "distance_m": 260,
+      "match_status": "MATCHED",
+      "naver_place_id": "1168624564",
+      "naver_url": "https://map.naver.com/p/entry/place/1168624564?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271914%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "엉클부대찌개(1인)",
+          "rep": true
+        },
+        {
+          "name": "스팸부대찌개(1인)",
+          "rep": true
+        },
+        {
+          "name": "라면사리/공기밥 무한",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_18",
+      "sikdae_name": "영칼로리포케본점",
+      "naver_name": "영칼로리포케 본점",
+      "category": "샐러드/포케",
+      "distance_m": 390,
+      "match_status": "MATCHED",
+      "naver_place_id": "1003048179",
+      "naver_url": "https://map.naver.com/p/entry/place/1003048179?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271914%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "연어 포케",
+          "rep": true
+        },
+        {
+          "name": "훈제오리 포케",
+          "rep": true
+        },
+        {
+          "name": "닭가슴살 샐러드",
+          "rep": false
+        },
+        {
+          "name": "우삼겹 메밀면 포케",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_19",
+      "sikdae_name": "오가네 대구왕뽈데기(전민점)",
+      "naver_name": "오가네 대구왕뽈데기 전민점",
+      "category": "한식",
+      "distance_m": 710,
+      "match_status": "MATCHED",
+      "naver_place_id": "32079613",
+      "naver_url": "https://map.naver.com/p/entry/place/32079613?lng=127.4025146&lat=36.3982635&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611280954%26locale%3Dko%26svcName%3Dmap_pcv5&entry=plt&searchType=place",
+      "menus": [
+        {
+          "name": "대구뽈탕(점심특선)",
+          "rep": true
+        },
+        {
+          "name": "대구왕뽈찜(소)",
+          "rep": true
+        },
+        {
+          "name": "알탕",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_20",
+      "sikdae_name": "오유미당",
+      "naver_name": "오유미당 대전문지점",
+      "category": "일식",
+      "distance_m": 240,
+      "match_status": "MATCHED",
+      "naver_place_id": "1093294367",
+      "naver_url": "https://map.naver.com/p/entry/place/1093294367?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271916%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "오유미당 돈카츠",
+          "rep": true
+        },
+        {
+          "name": "치즈폭탄 돈카츠",
+          "rep": true
+        },
+        {
+          "name": "얼큰 돈카츠 쌀국수",
+          "rep": false
+        },
+        {
+          "name": "소고기 쌀국수",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_21",
+      "sikdae_name": "울엄마양평해장국(전민점)",
+      "naver_name": "울엄마양평해장국 전민점",
+      "category": "한식",
+      "distance_m": 630,
+      "match_status": "MATCHED",
+      "naver_place_id": "36231008",
+      "naver_url": "https://map.naver.com/p/entry/place/36231008?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271916%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "양평해장국",
+          "rep": true
+        },
+        {
+          "name": "뼈해장국",
+          "rep": true
+        },
+        {
+          "name": "내장탕",
+          "rep": false
+        },
+        {
+          "name": "선지해장국",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_22",
+      "sikdae_name": "의령소바수라청",
+      "naver_name": "의령소바수라청 전민점",
+      "category": "분식/면",
+      "distance_m": 660,
+      "match_status": "MATCHED",
+      "naver_place_id": "37956059",
+      "naver_url": "https://map.naver.com/p/entry/place/37956059?lng=127.4034103&lat=36.3980547&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611280958%26locale%3Dko%26svcName%3Dmap_pcv5&searchType=place&c=15.00,0,0,0,dh",
+      "menus": [
+        {
+          "name": "냉소바",
+          "rep": true
+        },
+        {
+          "name": "온소바",
+          "rep": true
+        },
+        {
+          "name": "비빔소바",
+          "rep": false
+        },
+        {
+          "name": "소바+돈까스 세트",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_23",
+      "sikdae_name": "인디(문지점)",
+      "naver_name": "인디 문지점",
+      "category": "아시안",
+      "distance_m": 290,
+      "match_status": "MATCHED",
+      "naver_place_id": "1070559290",
+      "naver_url": "https://map.naver.com/p/entry/place/1070559290?lng=127.4057989&lat=36.3936376&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611280959%26locale%3Dko%26svcName%3Dmap_pcv5&entry=plt&searchType=place",
+      "menus": [
+        {
+          "name": "런치 커리 세트(커리+난+밥)",
+          "rep": true
+        },
+        {
+          "name": "치킨 마크니 커리",
+          "rep": true
+        },
+        {
+          "name": "갈릭 난",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_24",
+      "sikdae_name": "전민엄마김밥 본점",
+      "naver_name": "전민엄마김밥 본점",
+      "category": "분식/면",
+      "distance_m": 570,
+      "match_status": "MATCHED",
+      "naver_place_id": "1395556748",
+      "naver_url": "https://map.naver.com/p/entry/place/1395556748?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271918%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "엄마김밥",
+          "rep": true
+        },
+        {
+          "name": "참치김밥",
+          "rep": true
+        },
+        {
+          "name": "신라면",
+          "rep": false
+        },
+        {
+          "name": "제육덮밥",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_25",
+      "sikdae_name": "제면소의하루 문지전민점",
+      "naver_name": "제면소의하루 문지전민점",
+      "category": "분식/면",
+      "distance_m": 310,
+      "match_status": "MATCHED",
+      "naver_place_id": "2092035236",
+      "naver_url": "https://map.naver.com/p/entry/place/2092035236?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271918%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "멸치국수",
+          "rep": true
+        },
+        {
+          "name": "비빔국수",
+          "rep": true
+        },
+        {
+          "name": "수제돈까스",
+          "rep": false
+        },
+        {
+          "name": "얼큰칼국수",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_26",
+      "sikdae_name": "철판순대",
+      "naver_name": "거시기철판순대",
+      "category": "한식",
+      "distance_m": 640,
+      "match_status": "MATCHED",
+      "naver_place_id": "38737380",
+      "naver_url": "https://map.naver.com/p/entry/place/38737380?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271919%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "순대국밥",
+          "rep": true
+        },
+        {
+          "name": "철판순대볶음(1인)",
+          "rep": true
+        },
+        {
+          "name": "얼큰순대국밥",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_27",
+      "sikdae_name": "춘천집닭갈비(대전)",
+      "naver_name": "춘천집닭갈비",
+      "category": "한식",
+      "distance_m": 620,
+      "match_status": "MATCHED",
+      "naver_place_id": "20370861",
+      "naver_url": "https://map.naver.com/p/entry/place/20370861?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271919%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "닭갈비(1인분)",
+          "rep": true
+        },
+        {
+          "name": "치즈닭갈비(1인분)",
+          "rep": true
+        },
+        {
+          "name": "우동사리 / 볶음밥",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_28",
+      "sikdae_name": "토담집(유성)",
+      "naver_name": "토담집 유성",
+      "category": "한식",
+      "distance_m": 450,
+      "match_status": "MATCHED",
+      "naver_place_id": "36384042",
+      "naver_url": "https://map.naver.com/p/entry/place/36384042?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271920%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "백반정식",
+          "rep": true
+        },
+        {
+          "name": "김치찌개",
+          "rep": true
+        },
+        {
+          "name": "된장찌개",
+          "rep": false
+        },
+        {
+          "name": "제육볶음 정식",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_29",
+      "sikdae_name": "파리바게뜨 대전전민",
+      "naver_name": "파리바게뜨 대전전민점",
+      "category": "카페/디저트",
+      "distance_m": 610,
+      "match_status": "MATCHED",
+      "naver_place_id": "1991810142",
+      "naver_url": "https://map.naver.com/p/entry/place/1991810142?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271920%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "런치 샌드위치 세트",
+          "rep": true
+        },
+        {
+          "name": "케이준 치킨 샐러드",
+          "rep": true
+        },
+        {
+          "name": "아메리카노",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_30",
+      "sikdae_name": "포케셀라",
+      "naver_name": "포케샐라",
+      "category": "샐러드/포케",
+      "distance_m": 340,
+      "match_status": "MATCHED",
+      "naver_place_id": "1066898808",
+      "naver_url": "https://map.naver.com/p/entry/place/1066898808?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271921%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "연어 포케",
+          "rep": true
+        },
+        {
+          "name": "수비드 목살 포케",
+          "rep": true
+        },
+        {
+          "name": "닭가슴살 샐러드",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_31",
+      "sikdae_name": "피자마루(전민점)",
+      "naver_name": "피자마루 전민점",
+      "category": "패스트푸드",
+      "distance_m": 680,
+      "match_status": "MATCHED",
+      "naver_place_id": "13395574",
+      "naver_url": "https://map.naver.com/p/entry/place/13395574?c=14.56,0,0,0,dh&placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611271921%26locale%3Dko%26svcName%3Dmap_pcv5",
+      "menus": [
+        {
+          "name": "이탈리안 치즈피자 (L)",
+          "rep": true
+        },
+        {
+          "name": "페퍼로니 피자 (L)",
+          "rep": true
+        },
+        {
+          "name": "불고기 피자 (L)",
+          "rep": false
+        }
+      ]
+    },
+    {
+      "id": "rest_32",
+      "sikdae_name": "(주)리앤이라마띠네 카이스트문지점",
+      "naver_name": "KAIST 문지캠퍼스 구내식당",
+      "category": "구내식당",
+      "distance_m": 120,
+      "match_status": "CAMPUS_WEB",
+      "naver_place_id": null,
+      "naver_url": "https://www.kaist.ac.kr/kr/html/campus/053001.html?dvs_cd=icc",
+      "menus": [
+        {
+          "name": "문지캠퍼스 점심 백반 (한식)",
+          "rep": true
+        },
+        {
+          "name": "문지캠퍼스 점심 특식 (일품/양식)",
+          "rep": true
+        },
+        {
+          "name": "문지캠퍼스 저녁 식단",
+          "rep": false
+        }
+      ]
+    }
+  ]
+}
